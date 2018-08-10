@@ -7,7 +7,7 @@ Search by keyword from youtube, will respond 10 youtube videos to pick<br>
 USAGE: <br>
 ![search1](https://github.com/MadeYoga/San/blob/master/img/s.PNG)
 ###  n>p <br>
-you can pick a song more then once from a search result or playlist<br>
+you can pick a song more than once from a search result or playlist<br>
 USAGE: <br>
 ![pick1](https://github.com/MadeYoga/San/blob/master/img/p.PNG)<br>
 <br>
