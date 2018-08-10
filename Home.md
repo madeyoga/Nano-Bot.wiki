@@ -8,12 +8,12 @@ USAGE: <br>
 ![search1](https://github.com/MadeYoga/San/blob/master/img/s.PNG)
 ###  n>p <br>
 you can pick a song more than once from a search result or playlist<br>
-USAGE: <br>
+USAGE: `n>p <entry_number>` or `n>p <youtube_link>`<br>
 ![pick1](https://github.com/MadeYoga/San/blob/master/img/p.PNG)<br>
 <br>
 ###  n>play <br>
 play has the same functionality with **p** command<br>
-USAGE: <br>
+USAGE: `n>p <entry_number>` or `n>p <youtube_link>` <br>
 ![play_link](https://github.com/MadeYoga/San/blob/master/img/play_link.PNG)<br>
 ###  n>playlist
 this command is used to get the last search result value.
