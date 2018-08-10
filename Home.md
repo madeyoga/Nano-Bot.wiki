@@ -38,12 +38,14 @@ this command is used to get the last search result value. so you don't have to s
 # MOD Commands
 
 ## n>add_role
-adding role to user<br>
-USAGE: adds role1, role2, role3 to user1 and user2<br>
-`n>add_role @role1 @role2 @user1 @user2 @role3`<br>
+adds role to user<br>
+USAGE: `n>add_role @role1 @role2 @user1 @user2 @role3`<br>
+adds role1, role2, role3 to user1 and user2<br>
 
-## n>rm_roles
--<br>
+## n>rm_role
+removes role from user<br>
+USAGE: `n>rm_role @role1 @role2 @role3 @user1 @user2`<br>
+removes role1, role2, role3 from user1 and user2
 
 ## n>c_text
 used to create a new text channel<br>
