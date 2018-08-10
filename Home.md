@@ -7,7 +7,7 @@ Search by keyword from youtube, will respond 10 youtube videos to pick<br>
 USAGE: <br>
 ![search1](https://github.com/MadeYoga/San/blob/master/img/s.PNG)
 ###  n>p <br>
-you can pick a song more than once from a search result or playlist<br>
+you can pick a song many times from a search result or playlist<br>
 USAGE: `n>p <entry_number>` or `n>p <youtube_link>`<br>
 ![pick1](https://github.com/MadeYoga/San/blob/master/img/p.PNG)<br>
 <br>
@@ -16,7 +16,7 @@ play has the same function as **p** command<br>
 USAGE: `n>play <entry_number>` or `n>play <youtube_link>` <br>
 ![play_link](https://github.com/MadeYoga/San/blob/master/img/play_link.PNG)<br>
 ###  n>playlist
-this command is used to get the last search result value.
+this command is used to get the last search result value. so you don't have to search `n>s` again.
 
 ###  n>pause / n>resume
 ![pauseresume](https://github.com/MadeYoga/San/blob/master/img/pause_resume.PNG)
@@ -62,3 +62,33 @@ USAGE: create a voice channel named **test_voice**<br>
 
 ### n>nick
 -<br>
+
+## Image Commands
+### n>anime
+9gag's <a href="https://9gag.com/anime-manga">anime & manga section</a>
+### n>comic
+9gag's <a href="https://9gag.com/comic">comic section</a>
+### n>kpop
+9gag's <a href="https://9gag.com/kpop">Kpop section</a>
+### n>wtf
+9gag's <a href="https://9gag.com/wtf">wtf section</a>
+### n>savage
+9gag's <a href="https://9gag.com/savage">savage section</a>
+### n>cosplay
+9gag's <a href="https://9gag.com/cosplay">cosplay section</a>
+
+## Info Commands
+### n>serverinfo
+`n>serverinfo`<br>
+### n>info
+`n>info @user`<br>
+### n>ping
+gets Nano-bot's ping
+`n>ping`<br>
+### n>avatar
+`n>avatar @user`<br>
+## Fun Commands
+### n>lenny
+`n>lenny`
+### n>flip
+`n>flip`
