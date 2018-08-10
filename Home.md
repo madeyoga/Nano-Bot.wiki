@@ -78,6 +78,16 @@ create a voice channel named **test_voice**<br>
 ### n>cosplay
 9gag's <a href="https://9gag.com/cosplay">cosplay section</a>
 
+## Translator Commands
+### n>translate
+USAGE: `n>translate <words>`<br>
+### n>translate_to
+USAGE: `n>translate_to`<br>
+By default, would translate to Japanese
+### n>translate_from
+USAGE: `n>translate_from`<br>
+Not recommended, because by default, its attempts to detect the source language
+
 ## Info Commands
 ### n>serverinfo
 `n>serverinfo`<br>
