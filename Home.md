@@ -46,14 +46,15 @@ USAGE: adds role1, role2, role3 to user1 and user2<br>
 -<br>
 
 ### n>c_text
-used to create a text channel
-USAGE: create a text channel named **test1**<br>
-`n>c_text test1`
+used to create a text channel<br>
+USAGE:`n>c_text test1`<br> 
+create a text channel named **test1**<br>
+
 
 ### n>c_voice
-used to create a voice channel
-USAGE: create a voice channel named **test_voice**<br>
-`n>c_voice test_voice`
+used to create a voice channel<br>
+USAGE: `n>c_voice test_voice`<br> 
+create a voice channel named **test_voice**<br>
 
 ### n>ban
 `n>ban @user @user1 @user2`<br>
