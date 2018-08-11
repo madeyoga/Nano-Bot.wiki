@@ -4,7 +4,7 @@ bot [Sites](https://discordbots.org/bot/458298539517411328)<br>
 # Music Commands
 ##  n>s <br>
 Search by keyword from youtube, will respond 10 youtube videos to pick<br>
-USAGE: <br>
+USAGE: `n>s <keywords>`<br>
 ![search1](https://github.com/MadeYoga/San/blob/master/img/s.PNG)
 ##  n>p <br>
 you can pick a song many times from a search result or playlist<br>
