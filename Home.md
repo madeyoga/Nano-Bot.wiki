@@ -1,6 +1,10 @@
 # Welcome to the Nano-Bot wiki!
-bot prefix **n>**<br>
-bot [Sites](https://discordbots.org/bot/458298539517411328)<br>
+prefix: **n>**
+
+bot [Sites](https://discordbots.org/bot/458298539517411328)
+
+[ChangeLog](https://github.com/MadeYoga/Nano-Bot/blob/master/changelog.md)
+
 # Music Commands
 ##  n>s <br>
 Search by keyword from youtube, will respond 10 youtube videos to pick<br>
