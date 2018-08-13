@@ -1,4 +1,7 @@
-# Welcome to the Nano-Bot wiki!
+# Welcome to the Nano-Bot wiki! 
+
+10/08/2018
+
 prefix: **n>**
 
 bot [Sites](https://discordbots.org/bot/458298539517411328)
