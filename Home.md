@@ -2,11 +2,11 @@
 
 10/08/2018
 
-prefix: **n>**
+prefix: ``n>``
 
-bot [Sites](https://discordbots.org/bot/458298539517411328)
+bot **[Sites](https://discordbots.org/bot/458298539517411328)**
 
-[ChangeLog](https://github.com/MadeYoga/Nano-Bot/blob/master/changelog.md)
+**[ChangeLog](https://github.com/MadeYoga/Nano-Bot/blob/master/changelog.md)**
 
 # Music Commands
 ##  n>s <br>
