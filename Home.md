@@ -1,7 +1,7 @@
 # Welcome to the Nano-Bot wiki! 
 last update: `14/08/2018`
 
-Features: **Music, PIXIV, 9GAG, Translator, Moderations**
+Features: **Music, [PIXIV](https://www.pixiv.net), [9GAG](https://9gag.com), Translator, Moderations**
 
 prefix: ``n>``
 
