@@ -1,12 +1,16 @@
 last update: `14/08/2018`
 
-Features: **Music, [PIXIV](https://www.pixiv.net), [9GAG](https://9gag.com), Translator, Moderations**
+Features: **Music, Reddit, [PIXIV](https://www.pixiv.net), [9GAG](https://9gag.com), Translator, Moderations**
 
 prefix: ``n>``
 
 bot **[Sites](https://discordbots.org/bot/458298539517411328)**
 
 **[ChangeLog](https://github.com/MadeYoga/Nano-Bot/blob/master/changelog.md)**
+
+## Reddit Commands
+### n>memes
+### n>rwtf
 
 ## Pixiv Commands
 ### n>pxv
