@@ -119,7 +119,7 @@ creates a new category named new_category
 USAGE: `n>translate <words>`<br>
 ### n>translate_to
 USAGE: `n>translate_to`<br>
-By default, would translate to Japanese
+By default, would translate to English
 ### n>translate_from
 USAGE: `n>translate_from`<br>
 Not recommended, because by default, its attempts to detect the source language
