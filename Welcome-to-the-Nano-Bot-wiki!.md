@@ -38,12 +38,12 @@ USAGE: `n>s <keywords>`<br>
 ![search1](https://github.com/MadeYoga/San/blob/master/img/s.PNG)
 ###  n>p <br>
 you can pick a song many times from a search result or playlist<br>
-USAGE: `n>p <entry_number>` or `n>p <youtube_link>`<br>
+USAGE: `n>p <entry_number>` or `n>p <youtube_link>` or `n>p <keywords>`<br>
 ![pick1](https://github.com/MadeYoga/San/blob/master/img/p.PNG)<br>
 <br>
 ###  n>play <br>
 play has the same function as **p** command<br>
-USAGE: `n>play <entry_number>` or `n>play <youtube_link>` <br>
+USAGE: `n>play <entry_number>` or `n>play <youtube_link>` or `n>play <keywords>` <br>
 ![play_link](https://github.com/MadeYoga/San/blob/master/img/play_link.PNG)<br>
 ###  n>playlist
 this command is used to get the last search result value. so you don't have to search `n>s` again.
@@ -65,7 +65,7 @@ this command is used to get the last search result value. so you don't have to s
 <br>
 ![s_limit](https://github.com/MadeYoga/San/blob/master/img/s_limit.PNG)
 
-## MOD Commands
+## MOD
 
 ### n>add_role
 adds role to user<br>
