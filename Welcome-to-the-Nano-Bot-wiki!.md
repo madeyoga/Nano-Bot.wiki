@@ -7,6 +7,15 @@ prefix: ``n>``
 bot **[Sites](https://discordbots.org/bot/458298539517411328)**
 
 **[ChangeLog](https://github.com/MadeYoga/Nano-Bot/blob/master/changelog.md)**
+## Other Commands
+### n>avatar
+`n>avatar @user`<br>
+### n>lenny
+`n>lenny`
+### n>flip
+`n>flip`
+### n>eva
+`n>eva 2 * 8 + 10`
 
 ## Reddit Commands
   - memes
