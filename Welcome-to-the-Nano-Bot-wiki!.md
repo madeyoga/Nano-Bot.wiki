@@ -9,8 +9,28 @@ bot **[Sites](https://discordbots.org/bot/458298539517411328)**
 **[ChangeLog](https://github.com/MadeYoga/Nano-Bot/blob/master/changelog.md)**
 
 ## Reddit Commands
-### n>memes
-### n>rwtf
+  - memes
+  - rwtf
+  - fgo
+    usage: `n>fgo`
+  - fgoart
+    usage: `n>fgoart` -> fgo's fan art
+  - anime
+    usage: `n>anime` 
+  - scathach
+    usage: `n>scathach`
+  - animeme
+    usage: `n>animeme`
+  - dank
+    usage: `n>dank`
+  - [moescape](https://reddit.com/r/moescape)
+    usage: `n>moescape`
+  - aniwallp
+    usage: `n>aniwallp`
+  - tsun
+    usage: `n>tsun`
+  - waifu
+    usage: `n>waifu` -> picks random waifu
 
 ## Pixiv Commands
 ### n>pxv
@@ -19,9 +39,6 @@ USAGE: `n>pxv anime`, search `anime` illustrations from pixiv
 ### n>pxv_user
 search Pixiv's users based by name<br>
 USAGE: `n>pxv_user chrome`, search pixiv's users named `chrome`
-### n>fgo
-search FGO from pixiv<br>
-USAGE: `n>fgo`
 ### n>illust
 get recommended illustrations on pixiv
 USAGE: `n>illust`
