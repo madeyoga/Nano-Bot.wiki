@@ -1,4 +1,4 @@
-last update: `15/08/2018`
+last update: `16/09/2018`
 
 Features: **Music, Reddit, [PIXIV](https://www.pixiv.net), [9GAG](https://9gag.com), Translator, Moderations**
 
@@ -118,7 +118,7 @@ creates a new category named new_category
 -<br>
 
 ## Image Commands
-### n>anime
+### n>anime9
 9gag's <a href="https://9gag.com/anime-manga">anime & manga section</a>
 ### n>comic
 9gag's <a href="https://9gag.com/comic">comic section</a>
